@@ -1,0 +1,27 @@
+{
+  "name": "calculator-module",
+  "version": "1.0.0",
+  "description": "Simple calculator module with professional-grade unit testing.",
+  "main": "src/calculator.js",
+  "scripts": {
+    "test": "jest --runInBand",
+    "test:watch": "jest --watch",
+    "coverage": "jest --coverage",
+    "lint": "eslint ."
+  },
+  "keywords": [
+    "calculator",
+    "jest",
+    "unit-testing"
+  ],
+  "author": "",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  },
+  "devDependencies": {
+    "eslint": "^9.24.0",
+    "globals": "^15.15.0",
+    "jest": "^29.7.0"
+  }
+}
